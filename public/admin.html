@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Vijayawada Waterproofing</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Mukta:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0A2540;
+      --navy-soft: #123659;
+      --blue: #0A7BC2;
+      --gold: #FFB020;
+      --gold-hover: #E59B10;
+      --white: #FFFFFF;
+      --surface-alt: #F3F7FB;
+      --line: rgba(10, 37, 64, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font: 16px/1.55 Mukta, Arial, sans-serif;
+      margin: 0;
+      color: var(--navy);
+      background: var(--surface-alt);
+    }
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      border-bottom: 3px solid var(--gold);
+      padding: 16px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font: 800 18px/1.1 "Bricolage Grotesque", Arial, sans-serif;
+    }
+
+    .brand svg {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+    }
+
+    .back-link {
+      color: var(--gold);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 14.5px;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 24px 48px;
+    }
+
+    h1,
+    h2 {
+      font-family: "Bricolage Grotesque", Arial, sans-serif;
+      margin-top: 0;
+      color: var(--navy);
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin: 26px 0 12px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--blue);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 10px 26px rgba(10, 37, 64, 0.08);
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      font-size: 14.5px;
+      margin-top: 8px;
+    }
+
+    input,
+    textarea {
+      display: block;
+      width: 100%;
+      padding: 10px 12px;
+      margin: 4px 0 12px;
+      border: 1.5px solid rgba(10, 37, 64, 0.22);
+      border-radius: 9px;
+      font: inherit;
+      color: var(--navy);
+      background: var(--white);
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(10, 123, 194, 0.2);
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 4px 6px 4px 0;
+      background: var(--gold);
+      color: var(--navy);
+      border: 0;
+      border-radius: 999px;
+      font: 700 15px Mukta, Arial, sans-serif;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    button:hover {
+      background: var(--gold-hover);
+    }
+
+    button.secondary {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    button.secondary:hover {
+      background: var(--blue);
+    }
+
+    button.danger {
+      background: transparent;
+      color: var(--navy);
+      border: 1.5px solid var(--line);
+    }
+
+    button.danger:hover {
+      border-color: var(--navy);
+      background: var(--surface-alt);
+    }
+
+    fieldset {
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      background: var(--surface-alt);
+    }
+
+    article {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--blue);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 10px 0;
+      white-space: pre-line;
+      box-shadow: 0 6px 16px rgba(10, 37, 64, 0.06);
+    }
+
+    #status,
+    #err {
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    [hidden] {
+      display: none;
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 12px 16px;
+      }
+
+      .container {
+        padding: 20px 16px 36px;
+      }
+
+      .card {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 320 320" role="img" aria-hidden="true">
+        <circle cx="160" cy="160" r="156" fill="#123659" />
+        <path d="M62 156L160 78l98 78" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#FFB020"
+          stroke-width="24" />
+        <path d="M96 170v74h128v-74l-64-50Z" fill="#FFFFFF" />
+        <path d="M160 165c14 22 27 34 27 50a27 27 0 0 1-54 0c0-16 13-28 27-50Z" fill="#0A7BC2" />
+      </svg>
+      <span>Vijayawada Waterproofing — Admin</span>
+    </div>
+    <a class="back-link" href="/">← Back to website</a>
+  </header>
+
+  <div class="container">
+    <form id="login" class="card">
+      <h1>Admin sign in</h1>
+      <label for="pw">Password</label>
+      <input type="password" id="pw" placeholder="Enter admin password" required>
+      <button type="submit">Log in</button>
+      <p id="err"></p>
+    </form>
+
+    <main id="panel" hidden>
+      <section class="card">
+        <h2>Website content</h2>
+        <label for="whatsapp">WhatsApp (with country code, digits only)</label>
+        <input id="whatsapp" placeholder="917032554637">
+        <label for="phone">Phone number</label>
+        <input id="phone" placeholder="7032554637">
+        <div id="services"></div>
+        <button type="button" id="add" class="secondary">Add service</button>
+        <button type="button" id="save">Save changes</button>
+        <p id="status"></p>
+      </section>
+
+      <section>
+        <h2>Enquiries</h2>
+        <div id="list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    function addService(s = { spot: '', name: '', info: '' }) {
+      const f = document.createElement('fieldset');
+      for (const [k, label] of [['spot', 'Short name'], ['name', 'Title'], ['info', 'Description']]) {
+        const lbl = document.createElement('label');
+        lbl.textContent = label;
+        const i = document.createElement(k === 'info' ? 'textarea' : 'input');
+        i.name = k;
+        i.value = s[k];
+        if (k === 'info') i.rows = 2;
+        lbl.append(i);
+        f.append(lbl);
+      }
+      const x = document.createElement('button');
+      x.type = 'button';
+      x.className = 'danger';
+      x.textContent = 'Remove';
+      x.onclick = () => f.remove();
+      f.append(x);
+      $('services').append(f);
+    }
+    async function load() {
+      const r = await fetch('/api/enquiries'); if (!r.ok) return;
+      const c = await (await fetch('/api/content')).json();
+      $('login').hidden = true; $('panel').hidden = false;
+      $('whatsapp').value = c.whatsapp; $('phone').value = c.phone;
+      $('services').textContent = ''; c.services.forEach(addService);
+      $('list').textContent = '';
+        const enquiries = await r.json();
+        if (!enquiries.length) {
+          const empty = document.createElement('article');
+          empty.textContent = 'No enquiries yet.';
+          $('list').append(empty);
+          return;
+        }
+        for (const q of enquiries) {
+          const a = document.createElement('article');
+          a.textContent = `${new Date(q.at).toLocaleString()}\n${q.who}, ${q.phone}\n${q.email}\n${q.area}\nWhatsApp opt-in: ${q.whatsappConsent ? 'yes' : 'no'}\n${q.details}`;
+          $('list').append(a);
+        }
+      }
+      $('login').onsubmit = async e => {
+        e.preventDefault();
+        const r = await fetch('/api/login', { method: 'POST', body: JSON.stringify({ password: $('pw').value }) });
+        if (r.ok) load(); else $('err').textContent = r.status === 429 ? 'Too many tries. Wait 15 minutes.' : 'Wrong password.';
+      };
+      $('add').onclick = () => addService();
+      $('save').onclick = async () => {
+        const services = [...$('services').children].map(f => Object.fromEntries(['spot', 'name', 'info'].map(k => [k, f.querySelector(`[name=${k}]`).value])));
+        const r = await fetch('/api/content', { method: 'PUT', body: JSON.stringify({ services, whatsapp: $('whatsapp').value, phone: $('phone').value }) });
+        $('status').textContent = r.ok ? 'Saved.' : 'Not saved. Keep at least one service, or log in again.';
+      };
+      if (location.protocol === 'file:') $('err').textContent = 'Admin needs the server. Run node server.js and open http://localhost:3000/admin';
+      else load();
+  </script>
+</body>
+
+</html>

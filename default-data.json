@@ -1,0 +1,24 @@
+{
+ "content": {
+  "whatsapp": "",
+  "phone": "",
+  "services": [
+   {
+    "spot": "Terrace",
+    "name": "Terrace and roof waterproofing",
+    "info": "Cracks and poor slope let rain soak into the ceiling. We seal cracks and apply a waterproof coat."
+   },
+   {
+    "spot": "Road",
+    "name": "Road crack sealing and waterproofing",
+    "info": "Water entering cracks weakens the base and leads to potholes. We clean and seal cracks and protect the surface."
+   },
+   {
+    "spot": "Wall",
+    "name": "Wall dampness treatment",
+    "info": "Damp walls cause peeling paint and a musty smell. We find the source and treat the wall."
+   }
+  ]
+ },
+ "enquiries": []
+}
